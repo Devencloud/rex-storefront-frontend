@@ -1,0 +1,243 @@
+
+.admin-sales-page {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 38px 0 60px;
+  color: #f0eee9;
+}
+
+.admin-sales-heading {
+  margin-bottom: 30px;
+}
+
+.admin-sales-eyebrow {
+  margin: 0 0 9px;
+  color: #d5b58e;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .2em;
+}
+
+.admin-sales-heading h1 {
+  margin: 0;
+  color: #f0eee9;
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.admin-sales-heading > div > p:last-child {
+  margin: 9px 0 0;
+  color: #9296a0;
+  font-size: 13px;
+}
+
+/* Revenue highlight */
+
+.admin-revenue-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 205px;
+  padding: 36px 42px;
+  overflow: hidden;
+  border: 1px solid rgba(213, 181, 142, .23);
+  border-radius: 13px;
+  background:
+    radial-gradient(ellipse at 85% 50%, rgba(213, 181, 142, .12), transparent 45%),
+    linear-gradient(120deg, #191a1f, #25252a 65%, #191a1f);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, .2);
+}
+
+.admin-revenue-label {
+  margin: 0 0 13px;
+  color: #d5b58e;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .2em;
+}
+
+.admin-revenue-card h2 {
+  margin: 0;
+  color: #ead1ae;
+  font-size: clamp(36px, 5vw, 54px);
+  font-weight: 600;
+  letter-spacing: -.035em;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+
+.admin-revenue-caption {
+  margin: 13px 0 0;
+  color: #a5a5aa;
+  font-size: 12px;
+}
+
+.admin-revenue-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 78px;
+  height: 78px;
+  border: 1px solid rgba(213, 181, 142, .3);
+  border-radius: 50%;
+  color: #d5b58e;
+  font-size: 38px;
+  font-weight: 400;
+  background: rgba(213, 181, 142, .07);
+}
+
+/* Product performance */
+
+.admin-sales-section {
+  margin-top: 38px;
+}
+
+.admin-sales-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.admin-sales-section-heading h2 {
+  margin: 0;
+  color: #f0eee9;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.admin-sales-section-heading p {
+  margin: 7px 0 0;
+  color: #9296a0;
+  font-size: 12px;
+}
+
+.admin-sales-section-heading > span {
+  padding: 8px 13px;
+  border: 1px solid rgba(213, 181, 142, .2);
+  border-radius: 7px;
+  background: rgba(213, 181, 142, .07);
+  color: #e5c69c;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.admin-sales-list {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.admin-sales-product {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-height: 104px;
+  padding: 13px 20px;
+  border: 1px solid rgba(190, 194, 201, .12);
+  border-radius: 10px;
+  background: linear-gradient(110deg, #17181c, #1c1d22);
+  transition: border-color .2s ease, background .2s ease;
+}
+
+.admin-sales-product:hover {
+  border-color: rgba(213, 181, 142, .3);
+  background: #202126;
+}
+
+.admin-sales-product-image {
+  width: 112px;
+  height: 72px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 7px;
+  background: #111216;
+}
+
+.admin-sales-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.admin-sales-product-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.admin-sales-product-info h3 {
+  margin: 0;
+  color: #eeeae3;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.admin-sales-product-info p {
+  margin: 7px 0 0;
+  color: #858995;
+  font-size: 11px;
+}
+
+.admin-sales-quantity {
+  min-width: 125px;
+  text-align: right;
+}
+
+.admin-sales-quantity span {
+  display: block;
+  margin-bottom: 7px;
+  color: #9296a0;
+  font-size: 11px;
+}
+
+.admin-sales-quantity strong {
+  color: #e5c69c;
+  font-size: 22px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 650px) {
+  .admin-sales-page {
+    padding-top: 25px;
+  }
+
+  .admin-sales-heading h1 {
+    font-size: 25px;
+  }
+
+  .admin-revenue-card {
+    min-height: 170px;
+    padding: 26px 22px;
+  }
+
+  .admin-revenue-icon {
+    width: 55px;
+    height: 55px;
+    font-size: 28px;
+  }
+
+  .admin-sales-product {
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .admin-sales-product-image {
+    width: 78px;
+    height: 62px;
+  }
+
+  .admin-sales-product-info h3 {
+    font-size: 13px;
+  }
+
+  .admin-sales-quantity {
+    min-width: 75px;
+  }
+
+  .admin-sales-quantity strong {
+    font-size: 19px;
+  }
+}
